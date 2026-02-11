@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prena, Be My Valentine?</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="https://www2.cs.uic.edu/~i101/SoundFiles/ImperialMarch60.wav" type="audio/wav">
+</audio>
+
+<div class="success-overlay" id="successScreen">
+    <h2>I Love You, Prena ❤️</h2>
+    <p>You Make My World Beautiful</p>
+</div>
+
+<div class="container" id="mainUI">
+    <div class="content-wrapper">
+        <div class="title-box">
+            <h1>Prena, Be My Valentine?</h1>
+            <p>From The First Day Of Campus To Forever 💕</p>
+        </div>
+
+        <div class="btn-group">
+            <button class="btn-yes" id="yesBtn" onclick="acceptProposal()">Yes, Always!</button>
+            <button class="btn-no" id="noBtn">No</button>
+        </div>
+    </div>
+</div>
+
+<canvas id="scene"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>

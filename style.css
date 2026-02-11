@@ -1,0 +1,75 @@
+:root {
+    --primary: #ff2e63;
+    --bg: #0f0205;
+    --text: #ffffff;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: var(--bg);
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+}
+
+canvas {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-wrapper {
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    text-shadow: 0 0 20px var(--primary);
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.btn-yes {
+    background-color: var(--primary);
+    color: white;
+}
+
+.btn-no {
+    background-color: gray;
+    color: white;
+}
+
+.success-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+@media (max-width:600px){
+    h1 { font-size:2rem; }
+}
